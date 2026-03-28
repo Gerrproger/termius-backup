@@ -104,6 +104,7 @@ No external Go dependencies — the project uses only the standard library.
 ```bash
 git clone https://github.com/medanosoft/termius-backup.git
 cd termius-backup
+make test             # Run tests
 make build            # Build for current platform
 make build-all        # Build for all platforms (output in dist/)
 make install          # Install to /usr/local/bin

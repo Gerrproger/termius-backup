@@ -1,7 +1,10 @@
 PREFIX ?= /usr/local/bin
 VERSION := 1.0.0
 
-.PHONY: build build-all install uninstall clean
+.PHONY: build build-all test install uninstall clean
+
+test:
+	go test -v ./...
 
 build:
 	go build -ldflags="-s -w" -o tb .
