@@ -1,0 +1,24 @@
+# Binaries
+tb
+tb.exe
+tr
+tr.exe
+termius-backup
+
+# Build output
+dist/
+
+# Backup files (may contain sensitive data)
+*.tbk
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / tools
+.idea/
+.vscode/
+.claude/
+*.swp
+*.swo
+*~
