@@ -9,13 +9,13 @@ Works on **macOS**, **Windows**, and **Linux**. The backup file (`.tbk`) is port
 **macOS / Linux:**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/jimmyalcala/termius-backup/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/jimmyalcala/termius-backup/master/install.sh | bash
 ```
 
 **Windows (PowerShell):**
 
 ```powershell
-irm https://raw.githubusercontent.com/jimmyalcala/termius-backup/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/jimmyalcala/termius-backup/master/install.ps1 | iex
 ```
 
 **From source:**
