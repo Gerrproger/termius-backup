@@ -62,8 +62,6 @@ tb restore termius-hostname-2026-03-28.tbk
 
 Backup files contain your Termius data **and encryption key**. Treat them like a password export — keep them safe and delete after use.
 
-No personal data is stored in this repository.
-
 ## Contributing
 
 Contributions are welcome! Here's how you can help:
@@ -91,7 +89,17 @@ Found a bug or have a suggestion? [Open an issue](https://github.com/medanosoft/
 - What you expected vs. what happened
 - Any error output
 
-## Building from source
+## Development
+
+### Requirements
+
+- [Go](https://go.dev/dl/) 1.21 or later
+- [Git](https://git-scm.com/)
+- `make` (included on macOS/Linux; on Windows use [Git Bash](https://gitforwindows.org/) or [WSL](https://learn.microsoft.com/en-us/windows/wsl/))
+
+No external Go dependencies — the project uses only the standard library.
+
+### Building from source
 
 ```bash
 git clone https://github.com/medanosoft/termius-backup.git
@@ -99,6 +107,15 @@ cd termius-backup
 make build            # Build for current platform
 make build-all        # Build for all platforms (output in dist/)
 make install          # Install to /usr/local/bin
+make clean            # Remove build artifacts
+```
+
+### Running locally
+
+```bash
+go run . help                # Run without building
+go run . backup              # Test backup
+go run . list my-backup.tbk  # Test list
 ```
 
 ## License
