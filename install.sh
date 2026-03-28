@@ -1,7 +1,7 @@
 #!/bin/bash
 set -euo pipefail
 
-REPO="medanosoft/termius-backup"
+REPO="jimmyalcala/termius-backup"
 INSTALL_DIR="${HOME}/.local/bin"
 
 # Detect platform

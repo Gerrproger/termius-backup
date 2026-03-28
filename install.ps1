@@ -1,4 +1,4 @@
-$repo = "medanosoft/termius-backup"
+$repo = "jimmyalcala/termius-backup"
 $installDir = "$env:LOCALAPPDATA\Programs\tb"
 $binary = "tb-windows-amd64.exe"
 

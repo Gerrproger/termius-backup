@@ -9,19 +9,19 @@ Works on **macOS**, **Windows**, and **Linux**. The backup file (`.tbk`) is port
 **macOS / Linux:**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/medanosoft/termius-backup/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/jimmyalcala/termius-backup/main/install.sh | bash
 ```
 
 **Windows (PowerShell):**
 
 ```powershell
-irm https://raw.githubusercontent.com/medanosoft/termius-backup/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/jimmyalcala/termius-backup/main/install.ps1 | iex
 ```
 
 **From source:**
 
 ```bash
-go install github.com/medanosoft/termius-backup@latest
+go install github.com/jimmyalcala/termius-backup@latest
 ```
 
 ## Usage
@@ -82,7 +82,7 @@ Contributions are welcome! Here's how you can help:
 
 ### Reporting issues
 
-Found a bug or have a suggestion? [Open an issue](https://github.com/medanosoft/termius-backup/issues) and include:
+Found a bug or have a suggestion? [Open an issue](https://github.com/jimmyalcala/termius-backup/issues) and include:
 
 - Your OS and version
 - Termius version
@@ -102,7 +102,7 @@ No external Go dependencies — the project uses only the standard library.
 ### Building from source
 
 ```bash
-git clone https://github.com/medanosoft/termius-backup.git
+git clone https://github.com/jimmyalcala/termius-backup.git
 cd termius-backup
 make test             # Run tests
 make build            # Build for current platform

@@ -282,7 +282,7 @@ func writeToTar(tw *tar.Writer, name string, data []byte) {
 	}
 }
 
-const repoAPI = "https://api.github.com/repos/medanosoft/termius-backup/releases/latest"
+const repoAPI = "https://api.github.com/repos/jimmyalcala/termius-backup/releases/latest"
 
 type githubRelease struct {
 	TagName string `json:"tag_name"`

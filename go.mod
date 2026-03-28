@@ -1,3 +1,3 @@
-module github.com/medanosoft/termius-backup
+module github.com/jimmyalcala/termius-backup
 
 go 1.26.1
