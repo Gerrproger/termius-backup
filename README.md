@@ -1,6 +1,6 @@
 # tb - Termius Backup & Restore
 
-Backup and restore your [Termius](https://termius.com/) hosts, SSH keys, snippets, and settings across machines
+Backup and restore your [Termius](https://termius.com/) hosts, SSH keys, snippets, and settings across machines.
 
 Works on **macOS**, **Windows**, and **Linux**. The backup file (`.tbk`) is portable between all three.
 
@@ -63,6 +63,43 @@ tb restore termius-hostname-2026-03-28.tbk
 Backup files contain your Termius data **and encryption key**. Treat them like a password export — keep them safe and delete after use.
 
 No personal data is stored in this repository.
+
+## Contributing
+
+Contributions are welcome! Here's how you can help:
+
+1. **Fork** the repository
+2. **Create a branch** for your feature or fix (`git checkout -b my-feature`)
+3. **Commit** your changes (`git commit -m "Add my feature"`)
+4. **Push** to your branch (`git push origin my-feature`)
+5. **Open a Pull Request**
+
+### Ideas for improvement
+
+- Support for selective backup/restore (e.g., only hosts, only keys)
+- Encrypted `.tbk` files with a user-provided password
+- Automatic scheduled backups
+- Support for more Termius data (port forwarding rules, known hosts)
+- Better error messages and edge case handling
+
+### Reporting issues
+
+Found a bug or have a suggestion? [Open an issue](https://github.com/medanosoft/termius-backup/issues) and include:
+
+- Your OS and version
+- Termius version
+- What you expected vs. what happened
+- Any error output
+
+## Building from source
+
+```bash
+git clone https://github.com/medanosoft/termius-backup.git
+cd termius-backup
+make build            # Build for current platform
+make build-all        # Build for all platforms (output in dist/)
+make install          # Install to /usr/local/bin
+```
 
 ## License
 

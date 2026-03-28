@@ -11,8 +11,6 @@ import (
 	"strings"
 )
 
-const credentialFile = ".termius-backup-key"
-
 func getTermiusDataDir() string {
 	// Termius on Linux uses ~/.config/Termius
 	configDir := os.Getenv("XDG_CONFIG_HOME")
