@@ -15,6 +15,7 @@ build-all:
 	GOOS=linux   GOARCH=amd64 go build -ldflags="-s -w" -o dist/tb-linux-amd64 .
 	GOOS=linux   GOARCH=arm64 go build -ldflags="-s -w" -o dist/tb-linux-arm64 .
 	GOOS=windows GOARCH=amd64 go build -ldflags="-s -w" -o dist/tb-windows-amd64.exe .
+	GOOS=windows GOARCH=arm64 go build -ldflags="-s -w" -o dist/tb-windows-arm64.exe .
 
 install: build
 	install -m 755 tb $(PREFIX)/tb
