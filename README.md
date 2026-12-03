@@ -9,19 +9,29 @@ Works on **macOS**, **Windows**, and **Linux**. The backup file (`.tbk`) is port
 **macOS / Linux:**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/jimmyalcala/termius-backup/master/install.sh | bash
+TAG='<release-tag>'
+curl -fsSLo install.sh "https://raw.githubusercontent.com/Gerrproger/termius-backup/${TAG}/install.sh"
+# Review the downloaded script, then:
+bash install.sh
 ```
 
 **Windows (PowerShell):**
 
 ```powershell
-irm https://raw.githubusercontent.com/jimmyalcala/termius-backup/master/install.ps1 | iex
+$tag = '<release-tag>'
+Invoke-WebRequest "https://raw.githubusercontent.com/Gerrproger/termius-backup/$tag/install.ps1" -OutFile install.ps1
+# Review the downloaded script, then:
+.\install.ps1
 ```
+
+Use an explicit release tag such as `v1.0.0`; do not pipe scripts from `master`.
+The installer downloads release binaries and `checksums.txt` only from
+`Gerrproger/termius-backup` and verifies the binary before installation.
 
 **From source:**
 
 ```bash
-go install github.com/jimmyalcala/termius-backup@latest
+go install github.com/Gerrproger/termius-backup@latest
 ```
 
 ## Usage
@@ -62,6 +72,12 @@ tb restore termius-hostname-2026-03-28.tbk
 
 Backup files contain your Termius data **and encryption key**. Treat them like a password export — keep them safe and delete after use.
 
+Release binaries are checked against the `checksums.txt` published with the same
+GitHub release, and update URLs/redirects are restricted to GitHub-owned hosts.
+Checksums detect a changed or mismatched payload, but do not independently
+authenticate the release publisher. Protecting the repository and its release
+credentials remains part of the trust model.
+
 ## Contributing
 
 Contributions are welcome! Here's how you can help:
@@ -82,7 +98,7 @@ Contributions are welcome! Here's how you can help:
 
 ### Reporting issues
 
-Found a bug or have a suggestion? [Open an issue](https://github.com/jimmyalcala/termius-backup/issues) and include:
+Found a bug or have a suggestion? [Open an issue](https://github.com/Gerrproger/termius-backup/issues) and include:
 
 - Your OS and version
 - Termius version
@@ -102,7 +118,7 @@ No external Go dependencies — the project uses only the standard library.
 ### Building from source
 
 ```bash
-git clone https://github.com/jimmyalcala/termius-backup.git
+git clone https://github.com/Gerrproger/termius-backup.git
 cd termius-backup
 make test             # Run tests
 make build            # Build for current platform
